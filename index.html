@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OrbitX</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="intro">
+  <h1>🌌 Solar System</h1>
+  <button onclick="startApp()">Explore</button>
+<div id="instructions">
+  <div class="panel">
+    <h2>🛰️ How to Use</h2>
+    <ul>
+      <li>🖱 Drag → rotate camera</li>
+      <li>🔍 Scroll → zoom in/out</li>
+      <li>👆 Click planet → view info</li>
+      <li>⚡ Use buttons → change speed</li>
+      
+    </ul>
+    <button onclick="closeInstructions()">Start Exploring</button>
+  </div>
+</div>
+<div id="creator">
+  <h3>🚀 Created by</h3>
+  <p><b>Ankit</b></p>
+  <p>Web Developer | Coder</p>
+  <button onclick="toggleAbout()">About Me</button>
+</div>
+
+<div id="aboutPanel">
+  <h2>About Creator</h2>
+  <p>
+    Hi, I am a developer who created this interactive Solar System project
+    using JavaScript and 3D graphics.<br>And special thanks to coder <b>Tanisha</b><br> 
+    
+  </p>
+  <button onclick="toggleAbout()">Close</button>
+</div>
+
+<div id="loader">Loading Universe...</div>
+
+<div id="infoBox"></div>
+
+<div id="controls">
+  <button onclick="speedUp()">Fast</button>
+  <button onclick="slowDown()">Slow</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/controls/OrbitControls.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>

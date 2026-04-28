@@ -1,0 +1,147 @@
+body {
+  margin:0;
+  overflow:hidden;
+  font-family:sans-serif;
+  background:black;
+}
+
+/* Intro Screen */
+#intro {
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:black;
+  color:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
+
+#intro h1 {
+  font-size:40px;
+}
+
+#intro button {
+  padding:10px 20px;
+  font-size:18px;
+  margin-top:20px;
+  cursor:pointer;
+  border:none;
+  border-radius:5px;
+}
+
+/* Loader */
+#loader {
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:black;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:998;
+  font-size:20px;
+}
+
+/* Info Box */
+#infoBox {
+  position:absolute;
+  right:15px;
+  bottom:15px;
+  width:260px;
+  background:rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+  color:white;
+  padding:15px;
+  border-radius:15px;
+  display:none;
+}
+
+/* Controls */
+#controls {
+  position:absolute;
+  left:10px;
+  bottom:10px;
+}
+
+#controls button {
+  padding:8px;
+  margin:5px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+#instructions {
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+#instructions .panel {
+  background:rgba(0,0,0,0.7);
+  backdrop-filter: blur(15px);
+  color:white;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  width:300px;
+}
+
+#instructions h2 {
+  margin-bottom:15px;
+}
+
+#instructions ul {
+  text-align:left;
+  margin-bottom:20px;
+}
+
+#instructions button {
+  padding:10px 20px;
+  cursor:pointer;
+  border:none;
+  border-radius:8px;
+}
+#instructions {
+  transition: opacity 0.5s;
+}
+#creator {
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:rgba(0,0,0,0.6);
+  color:white;
+  padding:10px;
+  border-radius:10px;
+  backdrop-filter: blur(10px);
+}
+
+#creator button {
+  margin-top:5px;
+  padding:5px 10px;
+  cursor:pointer;
+}
+
+/* About Panel */
+#aboutPanel {
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.9);
+  color:white;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+  padding:20px;
+  z-index:1000;
+}
